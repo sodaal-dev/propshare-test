@@ -1,0 +1,79 @@
+---
+alwaysApply: true
+---
+
+
+---
+description: Solidity smart contract security analysis standards.
+globs: "**/*.sol"
+alwaysApply: false
+---
+
+# SOLIDITY SECURITY AUDIT STANDARDS
+
+Analyze all in-scope Solidity contracts.
+
+## 1. Access Control
+- onlyOwner vulnerabilities.
+- Missing access control.
+- Role escalation.
+- Incorrect modifier implementation.
+- Initialization attacks.
+- Unauthorized upgrades.
+
+## 2. Reentrancy
+- Classic reentrancy.
+- Cross-function reentrancy.
+- Read-only reentrancy.
+- Callback-based attacks.
+- ERC777 callback risks.
+
+## 3. Accounting and Arithmetic
+- Integer overflow and underflow.
+- Precision loss.
+- Division truncation.
+- Incorrect rounding direction.
+- Incorrect decimal normalization.
+- Zero-supply calculations.
+
+## 4. Oracle Security
+- Spot-price manipulation.
+- Oracle staleness.
+- Incorrect decimal handling.
+- Manipulated exchange rates.
+- Vault share-price manipulation.
+- Incorrect collateral valuation.
+
+## 5. Lending and Borrowing
+- Incorrect collateral factor.
+- Borrow limit miscalculation.
+- Liquidation vulnerabilities.
+- Debt accounting manipulation.
+- Interest accrual errors.
+- Reserve accounting issues.
+
+## 6. Token Security
+- Fee-on-transfer tokens.
+- Rebasing tokens.
+- Non-standard ERC20 implementations.
+- Incorrect balance assumptions.
+- Missing return-value checks.
+
+## 7. ERC-4626
+- Donation attacks.
+- Share inflation.
+- Exchange-rate manipulation.
+- Incorrect preview functions.
+- Incorrect convertToAssets calculations.
+- Incorrect totalAssets accounting.
+- Missing minimum liquidity protection.
+
+## 8. Verification
+
+For each suspected issue:
+- Trace execution.
+- Identify attacker-controlled inputs.
+- Calculate state changes.
+- Verify exploitability.
+- Identify required preconditions.
+- Check existing mitigations.
