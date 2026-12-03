@@ -1,0 +1,25 @@
+{
+  "name": "propshare-lite",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hiring test template: fractional property shares with rent distribution",
+  "workspaces": [
+    "contracts",
+    "frontend"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "postinstall": "node scripts/prepare-env.js",
+    "prepare:env": "node scripts/prepare-env.js",
+    "setup": "node scripts/setup-local.js",
+    "chain": "npm run node -w contracts",
+    "deploy": "npm run deploy:local -w contracts",
+    "dev": "npm run dev -w frontend",
+    "start": "npm run setup && npm run dev",
+    "test": "npm run test -w contracts",
+    "compile": "npm run compile -w contracts",
+    "build": "npm run build -w frontend"
+  }
+}
